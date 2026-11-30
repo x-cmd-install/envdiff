@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1544052,
       "digest": "sha256:70a7b23e39c5e8d29e817bbee5c7d80e85b8f0666e635839f61ce5acedf0b9cd",
-      "download_count": 66,
+      "download_count": 67,
       "created_at": "2026-10-03T00:25:55Z",
       "updated_at": "2026-10-03T00:25:55Z",
       "browser_download_url": "https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_linux_amd64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1425916,
       "digest": "sha256:00ef3bc913d4917f29a3f03c21877f86b9c26d467e7723c76bbd67abe4ab8060",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-10-03T00:25:54Z",
       "updated_at": "2026-10-03T00:25:54Z",
       "browser_download_url": "https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_linux_arm64.tar.gz"
