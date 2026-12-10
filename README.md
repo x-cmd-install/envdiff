@@ -46,12 +46,12 @@ Total: **3,687** lines of code across **42** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 1 | 4 | 1 | 0 | 0 | 4 |
-| last180d | 2026-06-12 | 1 | 5 | 1 | 0 | 0 | 5 |
-| 360d | 2025-12-14 | 6 | 24 | 1 | 4 | 0 | 35 |
-| last720d | 2024-12-19 | 6 | 24 | 1 | 4 | 0 | 62 |
+| 30d | 2026-11-10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 1 | 4 | 1 | 0 | 0 | 4 |
+| last180d | 2026-06-13 | 1 | 5 | 1 | 0 | 0 | 5 |
+| 360d | 2025-12-15 | 6 | 24 | 1 | 4 | 0 | 35 |
+| last720d | 2024-12-20 | 6 | 24 | 1 | 4 | 0 | 62 |
 
 ## Release assets
 
@@ -73,6 +73,14 @@ Total: **3,687** lines of code across **42** files in the top 5 languages.
 | [envdiff_0.2.1_windows_arm64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_windows_arm64.sbom.json) | 32.2 KiB | `native/win/arm64` |
 | [envdiff_0.2.1_windows_arm64.zip](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_windows_arm64.zip) | 1.4 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/envdiff). **3** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.2.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for envdiff lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `envdiff` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -82,4 +90,4 @@ Install metadata for envdiff lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:15:46Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:30:07Z._
