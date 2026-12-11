@@ -46,12 +46,12 @@ x install envdiff
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 1 | 4 | 1 | 0 | 0 | 4 |
-| last180d | 2026-06-13 | 1 | 5 | 1 | 0 | 0 | 5 |
-| 360d | 2025-12-15 | 6 | 24 | 1 | 4 | 0 | 35 |
-| last720d | 2024-12-20 | 6 | 24 | 1 | 4 | 0 | 62 |
+| 30d | 2026-11-11 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 1 | 4 | 1 | 0 | 0 | 4 |
+| last180d | 2026-06-14 | 1 | 5 | 1 | 0 | 0 | 5 |
+| 360d | 2025-12-16 | 5 | 24 | 1 | 4 | 0 | 35 |
+| last720d | 2024-12-21 | 6 | 24 | 1 | 4 | 0 | 62 |
 
 ## Release 资产
 
@@ -73,14 +73,6 @@ x install envdiff
 | [envdiff_0.2.1_windows_arm64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_windows_arm64.sbom.json) | 32.2 KiB | `native/win/arm64` |
 | [envdiff_0.2.1_windows_arm64.zip](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_windows_arm64.zip) | 1.4 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/envdiff) 上共有 **4** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `0.2.1` | ✅ latest |
-
 ## 改进这些数据
 
 envdiff 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `envdiff` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +82,4 @@ envdiff 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:30:08Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:42:47Z._
