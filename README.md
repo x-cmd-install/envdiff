@@ -31,27 +31,27 @@ Total: **3,687** lines of code across **42** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.1` (2026-10-03)
-- **Last commit**: 2026-10-03
+- **Last commit**: 2026-12-12
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 26 · **Forks**: 0 · **Open issues**: 4 · **Contributors**: 2
+- **Stars**: 26 · **Forks**: 0 · **Open issues**: 5 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 24 · **Open PRs**: 1 · **Closed issues**: 4 · **Open issues**: 0 · **Commits**: 62
+- **Releases**: 6 · **Merged PRs**: 25 · **Open PRs**: 1 · **Closed issues**: 4 · **Open issues**: 1 · **Commits**: 64
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 1 | 4 | 1 | 0 | 0 | 4 |
-| last180d | 2026-06-15 | 1 | 5 | 1 | 0 | 0 | 5 |
-| 360d | 2025-12-17 | 5 | 24 | 1 | 4 | 0 | 35 |
-| last720d | 2024-12-22 | 6 | 24 | 1 | 4 | 0 | 62 |
+| 30d | 2026-11-13 | 0 | 1 | 1 | 0 | 1 | 1 |
+| last60d | 2026-10-14 | 0 | 1 | 1 | 0 | 1 | 1 |
+| 90d | 2026-09-14 | 1 | 5 | 1 | 0 | 1 | 5 |
+| last180d | 2026-06-16 | 1 | 6 | 1 | 0 | 1 | 6 |
+| 360d | 2025-12-18 | 5 | 25 | 1 | 4 | 1 | 35 |
+| last720d | 2024-12-23 | 6 | 25 | 1 | 4 | 1 | 64 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for envdiff lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:37:03Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:32:33Z._
