@@ -14,11 +14,11 @@ x install envdiff
 
 ## 代码洞察
 
-合计: **3,687** 行代码（覆盖前 5 种语言、共 **42** 个文件）。
+合计: **3,702** 行代码（覆盖前 5 种语言、共 **42** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 3,263 | 198 | 551 | 34 |
+| Go | 3,278 | 200 | 554 | 34 |
 | Json | 379 | 0 | 0 | 3 |
 | Sh | 45 | 10 | 13 | 1 |
 | Markdown | 0 | 470 | 225 | 4 |
@@ -31,7 +31,7 @@ x install envdiff
 ## 发布
 
 - **最新版本**: `v0.2.1` (2026-10-03)
-- **最近提交**: 2026-12-12
+- **最近提交**: 2026-12-14
 - **Release 含资产**: 15 个
 
 ## 流行度
@@ -40,18 +40,18 @@ x install envdiff
 
 ## 累计统计
 
-- **发布数**: 6 · **已合并 PR**: 25 · **开放 PR**: 1 · **已关闭 issue**: 4 · **开放 issue**: 1 · **提交数**: 64
+- **发布数**: 6 · **已合并 PR**: 27 · **开放 PR**: 0 · **已关闭 issue**: 5 · **开放 issue**: 0 · **提交数**: 68
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 1 | 1 | 0 | 1 | 1 |
-| last60d | 2026-10-14 | 0 | 1 | 1 | 0 | 1 | 1 |
-| 90d | 2026-09-14 | 1 | 5 | 1 | 0 | 1 | 5 |
-| last180d | 2026-06-16 | 1 | 6 | 1 | 0 | 1 | 6 |
-| 360d | 2025-12-18 | 5 | 25 | 1 | 4 | 1 | 35 |
-| last720d | 2024-12-23 | 6 | 25 | 1 | 4 | 1 | 64 |
+| 30d | 2026-11-14 | 0 | 3 | 0 | 1 | 0 | 3 |
+| last60d | 2026-10-15 | 0 | 3 | 0 | 1 | 0 | 3 |
+| 90d | 2026-09-15 | 1 | 7 | 0 | 1 | 0 | 7 |
+| last180d | 2026-06-17 | 1 | 8 | 0 | 1 | 0 | 8 |
+| 360d | 2025-12-19 | 5 | 26 | 0 | 5 | 0 | 37 |
+| last720d | 2024-12-24 | 6 | 27 | 0 | 5 | 0 | 68 |
 
 ## Release 资产
 
@@ -73,6 +73,14 @@ x install envdiff
 | [envdiff_0.2.1_windows_arm64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_windows_arm64.sbom.json) | 32.2 KiB | `native/win/arm64` |
 | [envdiff_0.2.1_windows_arm64.zip](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_windows_arm64.zip) | 1.4 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/envdiff) 上共有 **4** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `0.2.1` | ✅ latest |
+
 ## 改进这些数据
 
 envdiff 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `envdiff` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -82,4 +90,4 @@ envdiff 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T13:32:33Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T14:10:09Z._

@@ -14,11 +14,11 @@ x install envdiff
 
 ## Code insight
 
-Total: **3,687** lines of code across **42** files in the top 5 languages.
+Total: **3,702** lines of code across **42** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 3,263 | 198 | 551 | 34 |
+| Go | 3,278 | 200 | 554 | 34 |
 | Json | 379 | 0 | 0 | 3 |
 | Sh | 45 | 10 | 13 | 1 |
 | Markdown | 0 | 470 | 225 | 4 |
@@ -31,7 +31,7 @@ Total: **3,687** lines of code across **42** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.1` (2026-10-03)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 - **Assets in release**: 15
 
 ## Popularity
@@ -40,18 +40,18 @@ Total: **3,687** lines of code across **42** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 25 · **Open PRs**: 1 · **Closed issues**: 4 · **Open issues**: 1 · **Commits**: 64
+- **Releases**: 6 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 68
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 1 | 1 | 0 | 1 | 1 |
-| last60d | 2026-10-14 | 0 | 1 | 1 | 0 | 1 | 1 |
-| 90d | 2026-09-14 | 1 | 5 | 1 | 0 | 1 | 5 |
-| last180d | 2026-06-16 | 1 | 6 | 1 | 0 | 1 | 6 |
-| 360d | 2025-12-18 | 5 | 25 | 1 | 4 | 1 | 35 |
-| last720d | 2024-12-23 | 6 | 25 | 1 | 4 | 1 | 64 |
+| 30d | 2026-11-14 | 0 | 3 | 0 | 1 | 0 | 3 |
+| last60d | 2026-10-15 | 0 | 3 | 0 | 1 | 0 | 3 |
+| 90d | 2026-09-15 | 1 | 7 | 0 | 1 | 0 | 7 |
+| last180d | 2026-06-17 | 1 | 8 | 0 | 1 | 0 | 8 |
+| 360d | 2025-12-19 | 5 | 26 | 0 | 5 | 0 | 37 |
+| last720d | 2024-12-24 | 6 | 27 | 0 | 5 | 0 | 68 |
 
 ## Release assets
 
@@ -73,6 +73,14 @@ Total: **3,687** lines of code across **42** files in the top 5 languages.
 | [envdiff_0.2.1_windows_arm64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_windows_arm64.sbom.json) | 32.2 KiB | `native/win/arm64` |
 | [envdiff_0.2.1_windows_arm64.zip](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_windows_arm64.zip) | 1.4 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/envdiff). **3** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.2.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for envdiff lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `envdiff` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -82,4 +90,4 @@ Install metadata for envdiff lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:32:33Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:10:09Z._
