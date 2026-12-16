@@ -14,11 +14,11 @@ x install envdiff
 
 ## Code insight
 
-Total: **3,702** lines of code across **42** files in the top 5 languages.
+Total: **4,304** lines of code across **45** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 3,278 | 200 | 554 | 34 |
+| Go | 3,880 | 201 | 629 | 37 |
 | Json | 379 | 0 | 0 | 3 |
 | Sh | 45 | 10 | 13 | 1 |
 | Markdown | 0 | 470 | 225 | 4 |
@@ -30,48 +30,48 @@ Total: **3,702** lines of code across **42** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.2.1` (2026-10-03)
-- **Last commit**: 2026-12-14
+- **Latest**: `v1.0.0` (2026-12-16)
+- **Last commit**: 2026-12-15
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 26 · **Forks**: 0 · **Open issues**: 5 · **Contributors**: 2
+- **Stars**: 26 · **Forks**: 3 · **Open issues**: 5 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 27 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 68
+- **Releases**: 8 · **Merged PRs**: 28 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 70
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 3 | 0 | 1 | 0 | 3 |
-| last60d | 2026-10-16 | 0 | 3 | 0 | 1 | 0 | 3 |
-| 90d | 2026-09-16 | 1 | 7 | 0 | 1 | 0 | 7 |
-| last180d | 2026-06-18 | 1 | 8 | 0 | 1 | 0 | 8 |
-| 360d | 2025-12-20 | 5 | 26 | 0 | 5 | 0 | 37 |
-| last720d | 2024-12-25 | 6 | 27 | 0 | 5 | 0 | 68 |
+| 30d | 2026-11-16 | 2 | 4 | 0 | 1 | 0 | 4 |
+| last60d | 2026-10-17 | 2 | 4 | 0 | 1 | 0 | 4 |
+| 90d | 2026-09-17 | 3 | 8 | 0 | 1 | 0 | 8 |
+| last180d | 2026-06-19 | 3 | 9 | 0 | 1 | 0 | 9 |
+| 360d | 2025-12-21 | 7 | 27 | 0 | 5 | 0 | 38 |
+| last720d | 2024-12-26 | 8 | 28 | 0 | 5 | 0 | 70 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/checksums.txt) | 1.2 KiB | `other` |
-| [checksums.txt.pem](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/checksums.txt.pem) | 3.2 KiB | `other` |
-| [checksums.txt.sig](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/checksums.txt.sig) | 96 B | `other` |
-| [envdiff_0.2.1_darwin_amd64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_darwin_amd64.sbom.json) | 29.7 KiB | `native/darwin/x64` |
-| [envdiff_0.2.1_darwin_amd64.tar.gz](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_darwin_amd64.tar.gz) | 1.5 MiB | `native/darwin/x64` |
-| [envdiff_0.2.1_darwin_arm64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_darwin_arm64.sbom.json) | 29.7 KiB | `native/darwin/arm64` |
-| [envdiff_0.2.1_darwin_arm64.tar.gz](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_darwin_arm64.tar.gz) | 1.4 MiB | `native/darwin/arm64` |
-| [envdiff_0.2.1_linux_amd64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_linux_amd64.sbom.json) | 29.7 KiB | `native/linux/x64` |
-| [envdiff_0.2.1_linux_amd64.tar.gz](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_linux_amd64.tar.gz) | 1.5 MiB | `native/linux/x64` |
-| [envdiff_0.2.1_linux_arm64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_linux_arm64.sbom.json) | 29.7 KiB | `native/linux/arm64` |
-| [envdiff_0.2.1_linux_arm64.tar.gz](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_linux_arm64.tar.gz) | 1.4 MiB | `native/linux/arm64` |
-| [envdiff_0.2.1_windows_amd64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_windows_amd64.sbom.json) | 32.2 KiB | `native/win/x64` |
-| [envdiff_0.2.1_windows_amd64.zip](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_windows_amd64.zip) | 1.5 MiB | `native/win/x64` |
-| [envdiff_0.2.1_windows_arm64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_windows_arm64.sbom.json) | 32.2 KiB | `native/win/arm64` |
-| [envdiff_0.2.1_windows_arm64.zip](https://github.com/GBerghoff/envdiff/releases/download/v0.2.1/envdiff_0.2.1_windows_arm64.zip) | 1.4 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/checksums.txt) | 1.2 KiB | `other` |
+| [checksums.txt.pem](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/checksums.txt.pem) | 3.1 KiB | `other` |
+| [checksums.txt.sig](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/checksums.txt.sig) | 96 B | `other` |
+| [envdiff_1.0.0_darwin_amd64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_darwin_amd64.sbom.json) | 33.7 KiB | `native/darwin/x64` |
+| [envdiff_1.0.0_darwin_amd64.tar.gz](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_darwin_amd64.tar.gz) | 1.8 MiB | `native/darwin/x64` |
+| [envdiff_1.0.0_darwin_arm64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_darwin_arm64.sbom.json) | 33.7 KiB | `native/darwin/arm64` |
+| [envdiff_1.0.0_darwin_arm64.tar.gz](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_darwin_arm64.tar.gz) | 1.7 MiB | `native/darwin/arm64` |
+| [envdiff_1.0.0_linux_amd64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_linux_amd64.sbom.json) | 33.6 KiB | `native/linux/x64` |
+| [envdiff_1.0.0_linux_amd64.tar.gz](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_linux_amd64.tar.gz) | 1.8 MiB | `native/linux/x64` |
+| [envdiff_1.0.0_linux_arm64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_linux_arm64.sbom.json) | 33.6 KiB | `native/linux/arm64` |
+| [envdiff_1.0.0_linux_arm64.tar.gz](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_linux_arm64.tar.gz) | 1.6 MiB | `native/linux/arm64` |
+| [envdiff_1.0.0_windows_amd64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_windows_amd64.sbom.json) | 34.7 KiB | `native/win/x64` |
+| [envdiff_1.0.0_windows_amd64.zip](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_windows_amd64.zip) | 1.9 MiB | `native/win/x64` |
+| [envdiff_1.0.0_windows_arm64.sbom.json](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_windows_arm64.sbom.json) | 34.7 KiB | `native/win/arm64` |
+| [envdiff_1.0.0_windows_arm64.zip](https://github.com/GBerghoff/envdiff/releases/download/v1.0.0/envdiff_1.0.0_windows_arm64.zip) | 1.7 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -82,4 +82,4 @@ Install metadata for envdiff lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:29:29Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:54:35Z._
