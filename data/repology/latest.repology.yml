@@ -14,8 +14,8 @@
   srcname: envdiff-bin
   binname: envdiff-bin
   visiblename: envdiff-bin
-  version: 0.2.1
-  origversion: 0.2.1-1
+  version: 1.0.0
+  origversion: 1.0.0-1
   status: newest
   summary: CLI tool to snapshot and diff environments - helping find the differences that matter
   maintainers:
@@ -27,7 +27,7 @@
   visiblename: envdiff
   version: 0.2.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Cli tool to snapshot and diff environments - helping find the differences that matter
   maintainers:
     - kristoffer.pbs@gmail.com
@@ -38,7 +38,7 @@
   visiblename: envdiff
   version: 0.2.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Cli tool to snapshot and diff environments - helping find the differences that matter
   maintainers:
     - kristoffer.pbs@gmail.com
