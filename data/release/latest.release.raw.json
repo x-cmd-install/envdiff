@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1916849,
       "digest": "sha256:3999dcb633ed05d31647cd9b152982ed4e55c49fbc011b7ed405418a91908998",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-21T04:08:11Z",
       "updated_at": "2026-12-21T04:08:12Z",
       "browser_download_url": "https://github.com/GBerghoff/envdiff/releases/download/v1.1.0/envdiff_1.1.0_linux_amd64.tar.gz"
