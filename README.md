@@ -46,12 +46,12 @@ Total: **6,258** lines of code across **50** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 6 | 0 | 1 | 0 | 9 |
-| last60d | 2026-10-23 | 3 | 6 | 0 | 1 | 0 | 9 |
-| 90d | 2026-09-23 | 4 | 10 | 0 | 1 | 0 | 13 |
-| last180d | 2026-06-25 | 4 | 11 | 0 | 1 | 0 | 14 |
-| 360d | 2025-12-27 | 8 | 29 | 0 | 5 | 0 | 43 |
-| last720d | 2025-01-01 | 9 | 30 | 0 | 5 | 0 | 75 |
+| 30d | 2026-11-23 | 3 | 6 | 0 | 1 | 0 | 9 |
+| last60d | 2026-10-24 | 3 | 6 | 0 | 1 | 0 | 9 |
+| 90d | 2026-09-24 | 4 | 10 | 0 | 1 | 0 | 13 |
+| last180d | 2026-06-26 | 4 | 11 | 0 | 1 | 0 | 14 |
+| 360d | 2025-12-28 | 8 | 29 | 0 | 5 | 0 | 43 |
+| last720d | 2025-01-02 | 9 | 30 | 0 | 5 | 0 | 75 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for envdiff lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:45:34Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:03:28Z._
