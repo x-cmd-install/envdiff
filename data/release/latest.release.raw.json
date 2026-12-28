@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1928122,
       "digest": "sha256:aa2d145ae67ac013c2dfcf90d810998b1d93d1f5bfb9f9070ea63d8e97574dce",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-21T04:08:13Z",
       "updated_at": "2026-12-21T04:08:13Z",
       "browser_download_url": "https://github.com/GBerghoff/envdiff/releases/download/v1.1.0/envdiff_1.1.0_darwin_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1791850,
       "digest": "sha256:642fd8dcf39bedb5127cacf25bdd04ace554401ec036e77bd865fb584fcd8974",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-21T04:08:11Z",
       "updated_at": "2026-12-21T04:08:12Z",
       "browser_download_url": "https://github.com/GBerghoff/envdiff/releases/download/v1.1.0/envdiff_1.1.0_darwin_arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1916849,
       "digest": "sha256:3999dcb633ed05d31647cd9b152982ed4e55c49fbc011b7ed405418a91908998",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-21T04:08:11Z",
       "updated_at": "2026-12-21T04:08:12Z",
       "browser_download_url": "https://github.com/GBerghoff/envdiff/releases/download/v1.1.0/envdiff_1.1.0_linux_amd64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 1738210,
       "digest": "sha256:4ba2edde454d52cf726d354fde31279407594a38a89dd192b8f4868a30d5da43",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-21T04:08:12Z",
       "updated_at": "2026-12-21T04:08:13Z",
       "browser_download_url": "https://github.com/GBerghoff/envdiff/releases/download/v1.1.0/envdiff_1.1.0_linux_arm64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 1999793,
       "digest": "sha256:f58cd107468b39eba39758405045f3a152834434c8656d7ca2ed96000b4da053",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-21T04:08:11Z",
       "updated_at": "2026-12-21T04:08:13Z",
       "browser_download_url": "https://github.com/GBerghoff/envdiff/releases/download/v1.1.0/envdiff_1.1.0_windows_amd64.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1793435,
       "digest": "sha256:3949a73df3797ef4cf4fe6e22b303e0263ba344b7ad2838940325a1a545a6b59",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-21T04:08:11Z",
       "updated_at": "2026-12-21T04:08:12Z",
       "browser_download_url": "https://github.com/GBerghoff/envdiff/releases/download/v1.1.0/envdiff_1.1.0_windows_arm64.zip"
