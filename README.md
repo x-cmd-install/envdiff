@@ -14,11 +14,11 @@ x install envdiff
 
 ## Code insight
 
-Total: **6,258** lines of code across **50** files in the top 5 languages.
+Total: **6,339** lines of code across **50** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 5,834 | 213 | 765 | 41 |
+| Go | 5,915 | 215 | 769 | 41 |
 | Json | 379 | 0 | 0 | 3 |
 | Sh | 45 | 10 | 13 | 1 |
 | Markdown | 0 | 502 | 233 | 5 |
@@ -31,27 +31,27 @@ Total: **6,258** lines of code across **50** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.1.0` (2026-12-21)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2027-01-01
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 29 · **Forks**: 4 · **Open issues**: 5 · **Contributors**: 2
+- **Stars**: 29 · **Forks**: 5 · **Open issues**: 5 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 31 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 76
+- **Releases**: 9 · **Merged PRs**: 32 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 77
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 7 | 0 | 1 | 0 | 10 |
-| last60d | 2026-11-01 | 3 | 7 | 0 | 1 | 0 | 10 |
-| 90d | 2026-10-02 | 4 | 11 | 0 | 1 | 0 | 10 |
-| last180d | 2026-07-04 | 4 | 12 | 0 | 1 | 0 | 15 |
-| 360d | 2026-01-05 | 8 | 30 | 0 | 5 | 0 | 44 |
-| last720d | 2025-01-10 | 9 | 31 | 0 | 5 | 0 | 76 |
+| 30d | 2026-12-02 | 3 | 8 | 0 | 1 | 0 | 11 |
+| last60d | 2026-11-02 | 3 | 8 | 0 | 1 | 0 | 11 |
+| 90d | 2026-10-03 | 4 | 8 | 0 | 1 | 0 | 11 |
+| last180d | 2026-07-05 | 4 | 13 | 0 | 1 | 0 | 16 |
+| 360d | 2026-01-06 | 8 | 31 | 0 | 5 | 0 | 45 |
+| last720d | 2025-01-11 | 9 | 32 | 0 | 5 | 0 | 77 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for envdiff lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:14:03Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:46:17Z._
